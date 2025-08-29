@@ -1,0 +1,18 @@
+# Dependencies
+/node_modules
+
+# Production
+/build
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+
+# Config files with sensitive information
+config/private_keys.txt
+config/proxies.txt
