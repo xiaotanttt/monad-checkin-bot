@@ -31,7 +31,7 @@ monad-checkin-bot/
 
 1.  **Clone the repository (or download the files):**
     ```bash
-    git clone <your-repo-url>
+    git clone https://github.com/xiaotanttt/monad-checkin-bot
     cd monad-checkin-bot
     ```
 
